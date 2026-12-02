@@ -43,12 +43,6 @@ The goal is to create atmospheric games with memorable ideas, unexpected details
 
 </div>
 
-| Chapter | Title | Status |
-|---|---|---|
-| I | **The Call** | In Development |
-| II | **Find Her** | Planned |
-| III | **Untitled** | Planned |
-
 > **Maya — Illusion.**
 >
 > Look closely. Question everything.
