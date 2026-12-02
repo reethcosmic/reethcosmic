@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,45:25113d,100:5b1d68&height=220&section=header&text=REETHCOSMIC&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=INDIE%20GAMES%20%E2%80%A2%20WORLDS%20%E2%80%A2%20ANIMATION&descAlignY=58&descSize=14&animation=fadeIn" width="100%" alt="Reethcosmic banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,45:25113d,100:5b1d68&height=220&section=header&text=ReethCosmic&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=INDIE%20GAMES%20%E2%80%A2%20WORLDS%20%E2%80%A2%20ANIMATION&descAlignY=58&descSize=14&animation=fadeIn" width="100%" alt="Reethcosmic banner" />
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=18&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=650&lines=Building+worlds+that+stay+with+you.;Creating+games%2C+stories+and+visuals.;Every+illusion+has+a+secret." alt="Animated tagline" />
@@ -43,9 +43,14 @@ The goal is to create atmospheric games with memorable ideas, unexpected details
 
 </div>
 
-> **Maya — Illusion.**
->
-> Look closely. Question everything.
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=30&duration=2500&pause=1200&color=CBA6F7&center=true&vCenter=true&width=650&height=55&lines=MAYA+%E2%80%94+ILLUSION.;LOOK+CLOSELY.;QUESTION+EVERYTHING." alt="Maya — Illusion. Look closely. Question everything." />
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=3500&pause=1500&color=9B83B8&center=true&vCenter=true&width=600&height=35&lines=What+you+see+is+not+always+real...;Every+truth+hides+another+illusion...;Some+secrets+are+better+left+unseen..." alt="Mysterious animated messages" />
+
+</div>
 
 ## 🛠️ Creative Toolkit
 
